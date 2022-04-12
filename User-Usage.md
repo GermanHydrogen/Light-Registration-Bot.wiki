@@ -1,7 +1,4 @@
-## Prefix
-The default prefix for the bot is `!sb `.<br>
-If your community is using an custom version of the bot, the prefix can be
-found in the bots presence.
+This bot uses Slash Commands.
 
 ## Registering for an event
 Your not directly registering for a event, but a slot to an event, which is <br>
