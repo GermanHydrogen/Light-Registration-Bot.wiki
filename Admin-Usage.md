@@ -49,13 +49,12 @@ Displays the bot config of this guild.
 ## Event Creation
 
 1. Choose a suitable channel or create a new one, but every Event needs its own channel.
-2. If you use 
-3. Create a message containing a slotlist with the following rules:
+2. Create a message containing a slotlist with the following rules:
     - Begins with the string `>Slotlist<`
     - A *slot* is defined with the format `#[Number] [Slot Description] - [optional: Username]`
     - Every *slot* has its own line
-4. Send the message containing the slotlist
-5. Use the `create` command to initialize the slotlist.
+3. Send the message containing the slotlist
+4. Use the `create` command to initialize the slotlist.
 
 ### Advice
 - Don't use dashes in the slot description
